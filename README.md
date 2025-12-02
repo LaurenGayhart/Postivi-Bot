@@ -1,2 +1,2 @@
-# Postivi-Bot
-A bot that generates a random positive mantra for the user.
+# MadLibs
+Creates a story based on the user's design, incorporating a choose-your-own-adventure aspect. 
